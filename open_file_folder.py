@@ -1,9 +1,9 @@
 bl_info = {
     "name": "Open File Folder",
     "author": "hsuehyt",
-    "version": (1, 1, 0),
+    "version": (1, 2, 0),
     "blender": (4, 2, 0),
-    "location": "File > Open File Folder (below Open...) / 3D Viewport > Sidebar (N) > Shelf",
+    "location": "File > Open File Folder (below Open...)",
     "description": "Open the current .blend file's folder in Explorer/Finder, with the file selected",
     "doc_url": "https://github.com/hsuehyt/blender-open-file-folder",
     "category": "System",
@@ -38,16 +38,6 @@ class WM_OT_open_file_folder(bpy.types.Operator):
             self.report({'ERROR'}, f"Could not open folder: {e}")
             return {'CANCELLED'}
         return {'FINISHED'}
-
-
-class VIEW3D_PT_open_file_folder_shelf(bpy.types.Panel):
-    bl_space_type = 'VIEW_3D'
-    bl_region_type = 'UI'
-    bl_category = "Shelf"
-    bl_label = "My Shelf"
-
-    def draw(self, context):
-        self.layout.operator(WM_OT_open_file_folder.bl_idname, icon='FILE_FOLDER')
 
 
 # --- File menu: insert the item right below "Open..." -----------------------
@@ -146,7 +136,7 @@ def _uninstall_menu():
             pass
 
 
-classes = (WM_OT_open_file_folder, VIEW3D_PT_open_file_folder_shelf)
+classes = (WM_OT_open_file_folder,)
 
 
 def register():

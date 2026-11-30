@@ -8,8 +8,7 @@ A tiny **Blender** add-on that opens the current `.blend` file's folder in **Exp
 
 ## Where the button appears
 
-- **File menu:** **Open File Folder** is right below **Open…**.
-- **3D Viewport sidebar:** press **N**, open the **Shelf** tab and click **Open File Folder**.
+**File → Open File Folder**, right below **Open…**.
 
 If the file hasn't been saved yet, Blender shows the warning "Save the file first" instead.
 
@@ -28,7 +27,7 @@ If **Auto-Save Preferences** is on (it is by default), the add-on stays on after
 
 ## Tip: make it a shelf button with Quick Favorites
 
-Right-click the **Open File Folder** button → **Add to Quick Favorites**. From then on, press **Q** in the 3D Viewport to open your Quick Favorites menu from anywhere. It works like a Maya shelf, and you can add any other button or menu item the same way.
+Open the **File** menu, right-click **Open File Folder** → **Add to Quick Favorites**. From then on, press **Q** in the 3D Viewport to open your Quick Favorites menu from anywhere. It works like a Maya shelf, and you can add any other button or menu item the same way.
 
 ---
 
