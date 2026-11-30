@@ -10,6 +10,8 @@ A tiny **Blender** add-on that opens the current `.blend` file's folder in **Exp
 
 **File → Open File Folder**, right below **Open…**.
 
+![Open File Folder in Blender's File menu](images/file-menu.png)
+
 If the file hasn't been saved yet, Blender shows the warning "Save the file first" instead.
 
 ---
