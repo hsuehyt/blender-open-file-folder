@@ -8,7 +8,7 @@ A tiny **Blender** add-on that opens the current `.blend` file's folder in **Exp
 
 ## Where the button appears
 
-- **File menu:** **Open File Folder** is at the bottom of the menu.
+- **File menu:** **Open File Folder** is right below **Open…**.
 - **3D Viewport sidebar:** press **N**, open the **Shelf** tab and click **Open File Folder**.
 
 If the file hasn't been saved yet, Blender shows the warning "Save the file first" instead.
